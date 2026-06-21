@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Istreamer - iOS Icecast streaming</title>
+    <meta name="description" content="Istreamer is an iOS app for broadcasting live audio from iPhone to an Icecast server.">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="bar">
+        <a class="brand" href="./" aria-label="Istreamer home">
+          <img src="assets/app-icon.png" alt="">
+          <span>Istreamer</span>
+        </a>
+        <nav aria-label="Nawigacja">
+          <a href="./">Marketing</a>
+          <a href="privacy/">Polityka prywatności</a>
+          <a href="#english">English</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <div class="content">
+        <section class="hero" aria-labelledby="title-pl">
+          <img class="hero-icon" src="assets/app-icon.png" alt="">
+          <div>
+            <h1 id="title-pl">Istreamer</h1>
+            <p class="lead">Natywna aplikacja iOS do nadawania audio na żywo z iPhone'a na serwer Icecast.</p>
+            <div class="actions">
+              <a class="button" href="privacy/">Polityka prywatności</a>
+              <a class="button secondary" href="#english">English</a>
+            </div>
+          </div>
+        </section>
+
+        <section aria-labelledby="features-pl">
+          <h2 id="features-pl">Do czego służy</h2>
+          <p>Istreamer pozwala skonfigurować profil serwera Icecast, wybrać tryb HTTP PUT albo SOURCE i rozpocząć transmisję audio z mikrofonu iPhone'a.</p>
+          <div class="grid">
+            <article class="panel">
+              <h3>Icecast</h3>
+              <p>Obsługa hosta, portu, mountpointu, użytkownika source, TLS, trybu PUT/SOURCE i publicznych statystyk status-json.</p>
+            </article>
+            <article class="panel">
+              <h3>Audio</h3>
+              <p>Wejście mikrofonowe, poziomy peak/RMS, prosty limiter ochronny, AAC-LC i pakiety ADTS zgodne z Icecast.</p>
+            </article>
+            <article class="panel">
+              <h3>Dostępność</h3>
+              <p>Interfejs jest projektowany z myślą o VoiceOver, czytelnych etykietach, stabilnej kolejności fokusu i pracy bez wzroku.</p>
+            </article>
+          </div>
+        </section>
+
+        <section aria-labelledby="testing-pl">
+          <h2 id="testing-pl">Status</h2>
+          <p>Aplikacja jest w fazie TestFlight. Obecne testy skupiają się na stabilności start/stop, poprawnym pojawianiu się strumienia na Icecast, zachowaniu po utracie sieci oraz dostępności ekranów.</p>
+        </section>
+
+        <section id="english" class="language-block" lang="en" aria-labelledby="title-en">
+          <h2 id="title-en">Istreamer for iOS</h2>
+          <p>Istreamer is a native iOS app for broadcasting live audio from an iPhone to an Icecast server.</p>
+          <p>The app includes an Icecast profile, HTTP PUT and SOURCE source-client modes, microphone input, AAC-LC encoding, ADTS wrapping, basic metering, a protective limiter, public status-json statistics, and an event log.</p>
+          <p>Accessibility is a core requirement. The interface is designed around clear VoiceOver labels, predictable focus order, readable dynamic values, and controls that remain usable with assistive technologies.</p>
+        </section>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="bar">
+        <p>© 2026 Istreamer. Contact: <a href="mailto:miet@violinist.pl">miet@violinist.pl</a></p>
+      </div>
+    </footer>
+  </body>
+</html>
